@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="184" viewBox="0 0 840 184" fill="none" role="img" aria-label="Engineering Velocity telemetry">
+  <defs>
+    <linearGradient id="velRing" x1="0" y1="0" x2="100" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#39c5cf"/>
+      <stop offset="55%" stop-color="#58a6ff"/>
+      <stop offset="100%" stop-color="#a371f7"/>
+    </linearGradient>
+    <linearGradient id="velBarGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#39c5cf"/>
+      <stop offset="100%" stop-color="#3178c6"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="839" height="183" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+
+  <!-- Card Header -->
+  <text x="20" y="29" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8" fill="#8b949e">ENGINEERING VELOCITY · LIVE GRAPHQL TELEMETRY</text>
+  <g transform="translate(652, 14)">
+    <rect width="168" height="21" rx="5" fill="#102830"/>
+    <text x="84" y="14" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.5" fill="#39c5cf">PRIVATE-AWARE · DAILY</text>
+  </g>
+
+  <!-- Left Velocity Ring -->
+  <g transform="translate(26, 54)">
+    <circle cx="52" cy="52" r="40" stroke="#30363d" stroke-width="7.5"/>
+    <circle cx="52" cy="52" r="40" stroke="url(#velRing)" stroke-width="7.5" stroke-linecap="round"
+            stroke-dasharray="251.33" stroke-dashoffset="35.95" transform="rotate(-90 52 52)"/>
+    <text x="52" y="50" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="800" fill="#e6edf3">85.7%</text>
+    <text x="52" y="65" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#8b949e">12M SHARE</text>
+  </g>
+
+  <!-- Middle 3x2 KPIs -->
+  <g transform="translate(148, 48)"><rect width="129" height="53" rx="8" fill="#0d1117" stroke="#242a32" stroke-width="1"/><text x="11" y="25" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#e6edf3">3,774</text><text x="11" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10.5" fill="#8b949e">Commits (12m)</text></g><g transform="translate(286, 48)"><rect width="129" height="53" rx="8" fill="#0d1117" stroke="#242a32" stroke-width="1"/><text x="11" y="25" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#e6edf3">4,404</text><text x="11" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10.5" fill="#8b949e">Lifetime Commits</text></g><g transform="translate(424, 48)"><rect width="129" height="53" rx="8" fill="#0d1117" stroke="#242a32" stroke-width="1"/><text x="11" y="25" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#e6edf3">470</text><text x="11" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10.5" fill="#8b949e">Pull Requests</text></g><g transform="translate(148, 109)"><rect width="129" height="53" rx="8" fill="#0d1117" stroke="#242a32" stroke-width="1"/><text x="11" y="25" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#e6edf3">32</text><text x="11" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10.5" fill="#8b949e">Stars Earned</text></g><g transform="translate(286, 109)"><rect width="129" height="53" rx="8" fill="#0d1117" stroke="#242a32" stroke-width="1"/><text x="11" y="25" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#e6edf3">9</text><text x="11" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10.5" fill="#8b949e">Issues Filed</text></g><g transform="translate(424, 109)"><rect width="129" height="53" rx="8" fill="#0d1117" stroke="#242a32" stroke-width="1"/><text x="11" y="25" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#39c5cf">10.3 / day</text><text x="11" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="10.5" fill="#8b949e">12m Commit Pace</text></g>
+
+  <!-- Right 12-Month Commit Cadence Panel -->
+  <g transform="translate(566, 48)">
+    <rect width="254" height="114" rx="9" fill="#0d1117" stroke="#242a32" stroke-width="1"/>
+    <text x="12" y="18" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.5" fill="#8b949e">12M COMMIT CADENCE</text>
+    <text x="242" y="18" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#3fb950">● 325d ACTIVE</text>
+    <line x1="12" y1="69" x2="242" y2="69" stroke="#242a32" stroke-width="1"/>
+    <rect x="12.0" y="63.1" width="13.5" height="4.9" rx="2.5" fill="url(#velBarGrad)" fill-opacity="0.52"/><rect x="31.2" y="64.0" width="13.5" height="4.0" rx="2.5" fill="url(#velBarGrad)" fill-opacity="0.56"/><rect x="50.4" y="64.0" width="13.5" height="4.0" rx="2.5" fill="url(#velBarGrad)" fill-opacity="0.61"/><rect x="69.6" y="64.0" width="13.5" height="4.0" rx="2.5" fill="url(#velBarGrad)" fill-opacity="0.65"/><rect x="88.8" y="64.0" width="13.5" height="4.0" rx="2.5" fill="url(#velBarGrad)" fill-opacity="0.69"/><rect x="108.0" y="64.0" width="13.5" height="4.0" rx="2.5" fill="url(#velBarGrad)" fill-opacity="0.74"/><rect x="127.2" y="24.0" width="13.5" height="44.0" rx="2.5" fill="url(#velBarGrad)" fill-opacity="0.78"/><rect x="146.4" y="52.2" width="13.5" height="15.8" rx="2.5" fill="url(#velBarGrad)" fill-opacity="0.83"/><rect x="165.6" y="52.0" width="13.5" height="16.0" rx="2.5" fill="url(#velBarGrad)" fill-opacity="0.87"/><rect x="184.8" y="38.7" width="13.5" height="29.3" rx="2.5" fill="url(#velBarGrad)" fill-opacity="0.91"/><rect x="204.0" y="44.5" width="13.5" height="23.5" rx="2.5" fill="url(#velBarGrad)" fill-opacity="0.96"/><rect x="223.2" y="57.8" width="13.5" height="10.2" rx="2.5" fill="#39c5cf" fill-opacity="1.00"/>
+    <text x="12" y="82" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#6e7681">12m ago</text>
+    <text x="242" y="82" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5" fill="#6e7681">Now</text>
+    <line x1="12" y1="90" x2="242" y2="90" stroke="#242a32" stroke-width="1"/>
+    <text x="12" y="105" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#8b949e">Streak: <tspan fill="#e6edf3" font-weight="700">25d now · 95d best</tspan></text>
+  </g>
+</svg>

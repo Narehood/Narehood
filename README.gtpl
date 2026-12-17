@@ -1,37 +1,97 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Narehood/Narehood/output/dist/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Narehood/Narehood/output/dist/pacman-contribution-graph.svg">
-    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Narehood/Narehood/output/dist/pacman-contribution-graph.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Narehood/Narehood/main/profile/hero-dark.svg?sanitize=true">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Narehood/Narehood/main/profile/hero-light.svg?sanitize=true">
+    <img width="100%" alt="Narehood — Virtualization, AI Tooling, Self-Hosted Infra & Apps" src="https://raw.githubusercontent.com/Narehood/Narehood/main/profile/hero-dark.svg?sanitize=true">
   </picture>
 </p>
 
-### GitHub Stats
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Narehood/Narehood/main/profile/velocity-dark.svg?sanitize=true">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Narehood/Narehood/main/profile/velocity-light.svg?sanitize=true">
+    <img width="100%" alt="Engineering Velocity telemetry" src="https://raw.githubusercontent.com/Narehood/Narehood/main/profile/velocity-dark.svg?sanitize=true">
+  </picture>
+</p>
 
-<table>
-  <tr>
-    <td valign="top">
-      <img src="https://raw.githubusercontent.com/Narehood/Narehood/main/profile/stats.svg?sanitize=true" alt="Stats" />
-    </td>
-    <td valign="top">
-      <img src="https://raw.githubusercontent.com/Narehood/Narehood/main/profile/top-langs.svg?sanitize=true" alt="Most used languages" />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Narehood/Narehood/main/profile/runtime-dark.svg?sanitize=true">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Narehood/Narehood/main/profile/runtime-light.svg?sanitize=true">
+    <img width="100%" alt="Runtime Stack across top 20 languages" src="https://raw.githubusercontent.com/Narehood/Narehood/main/profile/runtime-dark.svg?sanitize=true">
+  </picture>
+</p>
 
-### 👷 Check out what I'm currently working on
-- [Narehood/xenadmin](https://github.com/Narehood/xenadmin) - A Modern XCP-ng Center (Alpha)
-- [Narehood/Narehood-AI](https://github.com/Narehood/Narehood-AI) - Codex and AI skills
-- [Narehood/VM-Setup](https://github.com/Narehood/VM-Setup) - General Linux/XCP-ng VM setup scripts
-- [Narehood/Stitch-Revitalized-For-Roku](https://github.com/Narehood/Stitch-Revitalized-For-Roku) - A Twitch app for Roku
-- [Narehood/Docker-Prep](https://github.com/Narehood/Docker-Prep) - Docker install and group setup helper
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Narehood/Narehood/main/profile/header-public-dark.svg?sanitize=true">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Narehood/Narehood/main/profile/header-public-light.svg?sanitize=true">
+    <img width="100%" alt="Public Repositories" src="https://raw.githubusercontent.com/Narehood/Narehood/main/profile/header-public-dark.svg?sanitize=true">
+  </picture>
+  <a href="https://github.com/Narehood/xenadmin">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Narehood/Narehood/main/profile/repo-xenadmin-dark.svg?sanitize=true">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Narehood/Narehood/main/profile/repo-xenadmin-light.svg?sanitize=true">
+      <img width="49.2%" alt="Narehood/xenadmin — A Modern XCP-ng Center (Alpha)" src="https://raw.githubusercontent.com/Narehood/Narehood/main/profile/repo-xenadmin-dark.svg?sanitize=true">
+    </picture>
+  </a>
+  <a href="https://github.com/Narehood/Narehood-AI">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Narehood/Narehood/main/profile/repo-narehood-ai-dark.svg?sanitize=true">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Narehood/Narehood/main/profile/repo-narehood-ai-light.svg?sanitize=true">
+      <img width="49.2%" alt="Narehood/Narehood-AI — Codex and AI skills" src="https://raw.githubusercontent.com/Narehood/Narehood/main/profile/repo-narehood-ai-dark.svg?sanitize=true">
+    </picture>
+  </a>
+  <a href="https://github.com/Narehood/VM-Setup">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Narehood/Narehood/main/profile/repo-vm-setup-dark.svg?sanitize=true">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Narehood/Narehood/main/profile/repo-vm-setup-light.svg?sanitize=true">
+      <img width="49.2%" alt="Narehood/VM-Setup — Linux and XCP-ng VM setup scripts" src="https://raw.githubusercontent.com/Narehood/Narehood/main/profile/repo-vm-setup-dark.svg?sanitize=true">
+    </picture>
+  </a>
+  <a href="https://github.com/Narehood/Stitch-Revitalized-For-Roku">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Narehood/Narehood/main/profile/repo-stitch-roku-dark.svg?sanitize=true">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Narehood/Narehood/main/profile/repo-stitch-roku-light.svg?sanitize=true">
+      <img width="49.2%" alt="Narehood/Stitch-Revitalized-For-Roku — A Twitch app for Roku" src="https://raw.githubusercontent.com/Narehood/Narehood/main/profile/repo-stitch-roku-dark.svg?sanitize=true">
+    </picture>
+  </a>
+  <a href="https://github.com/Narehood/Docker-Prep">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Narehood/Narehood/main/profile/repo-docker-prep-dark.svg?sanitize=true">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Narehood/Narehood/main/profile/repo-docker-prep-light.svg?sanitize=true">
+      <img width="49.2%" alt="Narehood/Docker-Prep — Docker install and group setup helper" src="https://raw.githubusercontent.com/Narehood/Narehood/main/profile/repo-docker-prep-dark.svg?sanitize=true">
+    </picture>
+  </a>
+  <a href="https://github.com/Narehood/dotfiles">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Narehood/Narehood/main/profile/repo-dotfiles-dark.svg?sanitize=true">
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Narehood/Narehood/main/profile/repo-dotfiles-light.svg?sanitize=true">
+      <img width="49.2%" alt="Narehood/dotfiles — Narehood Network Dot Files" src="https://raw.githubusercontent.com/Narehood/Narehood/main/profile/repo-dotfiles-dark.svg?sanitize=true">
+    </picture>
+  </a>
+</p>
 
-### 🌱 My latest projects
-- [Narehood/xenadmin](https://github.com/Narehood/xenadmin) - A Modern XCP-ng Center (Alpha)
-- [Narehood/Narehood-AI](https://github.com/Narehood/Narehood-AI) - Codex and AI skills
-- [Narehood/VM-Setup](https://github.com/Narehood/VM-Setup) - General Linux/XCP-ng VM setup scripts
-- [Narehood/Docker-Prep](https://github.com/Narehood/Docker-Prep) - Docker install and group setup helper
-- [Narehood/dotfiles](https://github.com/Narehood/dotfiles) - Narehood Network Dot Files
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Narehood/Narehood/main/profile/private-builds-dark.svg?sanitize=true">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Narehood/Narehood/main/profile/private-builds-light.svg?sanitize=true">
+    <img width="100%" alt="Private &amp; Org Builds" src="https://raw.githubusercontent.com/Narehood/Narehood/main/profile/private-builds-dark.svg?sanitize=true">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Narehood/Narehood/main/profile/header-activity-dark.svg?sanitize=true">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Narehood/Narehood/main/profile/header-activity-light.svg?sanitize=true">
+    <img width="100%" alt="Contribution Pipeline — Pacman Graph" src="https://raw.githubusercontent.com/Narehood/Narehood/main/profile/header-activity-dark.svg?sanitize=true">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Narehood/Narehood/output/dist/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Narehood/Narehood/output/dist/pacman-contribution-graph.svg">
+    <img alt="Pacman contribution graph" src="https://raw.githubusercontent.com/Narehood/Narehood/output/dist/pacman-contribution-graph.svg">
+  </picture>
+</p>
 
 ### ⭐ Recent Stars
 {{ range recentStars 5 }}
