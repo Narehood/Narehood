@@ -766,12 +766,6 @@ def render_hero(theme_name: str) -> str:
       53%, 100% {{ opacity: 0; transform: scale(1.8); }}
     }}
     .spark {{ transform-origin: 784px 68px; animation: sparkPop 11.5s ease-out infinite; }}
-
-    @keyframes livePulse {{
-      0%, 100% {{ opacity: 1; }}
-      50% {{ opacity: 0.45; }}
-    }}
-    .pulse {{ animation: livePulse 2.4s ease-in-out infinite; }}
   </style>
   <defs>
     <clipPath id="heroClip"><rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" rx="12"/></clipPath>
@@ -813,11 +807,11 @@ def render_hero(theme_name: str) -> str:
     <text x="28" y="56" font-family="{FONT_SANS}" font-size="30" font-weight="800" letter-spacing="-0.8" fill="{t['text']}">Narehood</text>
     <text x="28" y="80" font-family="{FONT_SANS}" font-size="13.5" font-weight="400" fill="{t['muted']}">Virtualization · AI Tooling · Self-Hosted Infra · Apps</text>
 
-    <!-- Status Pill -->
-    <g transform="translate(28, 96)">
-      <rect width="194" height="26" rx="13" fill="{t['green_soft']}" stroke="{t['green_border']}" stroke-width="1"/>
-      <circle cx="15" cy="13" r="4" fill="{t['green']}" class="pulse"/>
-      <text x="27" y="17" font-family="{FONT_SANS}" font-size="12" font-weight="600" fill="{t['green']}">Shipping xenadmin (Alpha)</text>
+    <!-- Inspiring Quote Callout -->
+    <g transform="translate(28, 95)">
+      <rect width="254" height="28" rx="7" fill="{t['chip_bg']}" fill-opacity="0.84" stroke="{t['border']}" stroke-width="1"/>
+      <rect x="0.5" y="5" width="3" height="18" rx="1.5" fill="{t['cyan']}"/>
+      <text x="14" y="18" font-family="{FONT_SANS}" font-size="12" font-style="italic" font-weight="500" fill="{t['text']}">"Stay hungry. Stay foolish."<tspan font-style="normal" font-weight="600" fill="{t['cyan']}">  — Steve Jobs</tspan></text>
     </g>
 
     <!-- Focus Chips -->
