@@ -95,8 +95,8 @@
 
 ### ⭐ Recent Stars
 
+- [OpenSignLabs/OpenSign](https://github.com/OpenSignLabs/OpenSign) - 🔥 The free &amp; Open Source DocuSign alternative
 - [pingdotgg/t3os](https://github.com/pingdotgg/t3os) - An OS for your agents. Pretty sloppy. Early alpha. Be careful.
 - [Narehood/Uptime-Canary](https://github.com/Narehood/Uptime-Canary)
 - [Narehood/xenadmin](https://github.com/Narehood/xenadmin) - A Modern XCP-ng Center (Alpha)
 - [expo/expo](https://github.com/expo/expo) - An open-source framework for making universal native apps with React. Expo runs on Android, iOS, and the web.
-- [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) - God&#39;s Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai
